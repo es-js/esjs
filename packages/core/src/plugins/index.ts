@@ -8,6 +8,7 @@ import * as fecha from './fecha'
 import * as funcion from './funcion'
 import * as json from './json'
 import * as mate from './mate'
+import * as mateAliases from './mate/aliases'
 import * as matriz from './matriz'
 import * as navegador from './navegador'
 import * as numero from './numero'
@@ -74,6 +75,8 @@ export const plugins = [
   ['fecha', fecha],
   ['numero', numero],
   ['promesa', promesa],
+  // Alias bindings have to be translated before the direct member rules.
+  ['mate-aliases', mateAliases],
   ['mate', mate],
   ['booleano', booleano],
   ['funcion', funcion],
